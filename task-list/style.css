@@ -1,1 +1,133 @@
-body{font:18px/1.6 system-ui,sans-serif;margin:0;color:#17212b}main,header,footer{max-width:56rem;margin:auto;padding:1rem}input,button{font:inherit;padding:.6rem;max-width:100%;box-sizing:border-box}button{cursor:pointer}img{max-width:100%;height:auto}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:1rem}.card{padding:1rem;background:#f4f4f4}:focus-visible{outline:3px solid #154c79;outline-offset:3px}
+body {
+  font: 18px/1.6 system-ui, -apple-system, sans-serif;
+  margin: 0;
+  color: #17212b;
+  background: #f4f7fa;
+}
+
+main,
+header,
+footer {
+  max-width: 42rem;
+  margin: 2rem auto;
+  padding: 1.5rem;
+}
+
+main {
+  background: #ffffff;
+  border: 1px solid #dbe3eb;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+h1 {
+  margin-top: 0;
+  color: #154c79;
+}
+
+form {
+  display: grid;
+  gap: 0.4rem;
+}
+
+.input-row {
+  display: flex;
+  gap: 0.6rem;
+}
+
+input {
+  flex: 1;
+  min-width: 0;
+}
+
+input,
+button {
+  font: inherit;
+  padding: 0.6rem 0.9rem;
+  max-width: 100%;
+  box-sizing: border-box;
+  border-radius: 8px;
+  border: 1px solid #b8c4d0;
+}
+
+button {
+  cursor: pointer;
+  background: #154c79;
+  color: #ffffff;
+  border-color: #154c79;
+}
+
+button:hover {
+  background: #103a5c;
+}
+
+.delete-btn {
+  background: #ffffff;
+  color: #b42318;
+  border-color: #e4b4af;
+  padding: 0.35rem 0.75rem;
+  font-size: 0.95rem;
+  flex-shrink: 0;
+}
+
+.delete-btn:hover {
+  background: #fef3f2;
+}
+
+#message {
+  min-height: 1.6em;
+  margin: 0.75rem 0;
+  font-size: 0.95rem;
+  color: #154c79;
+}
+
+#message.error {
+  color: #b42318;
+}
+
+#list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 0.6rem;
+}
+
+#list li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.75rem 1rem;
+  background: #f8fafc;
+  border: 1px solid #dbe3eb;
+  border-radius: 8px;
+  overflow-wrap: anywhere;
+}
+
+#list li.empty {
+  justify-content: center;
+  color: #5b6b7c;
+  font-style: italic;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+:focus-visible {
+  outline: 3px solid #154c79;
+  outline-offset: 3px;
+}
+
+@media (max-width: 520px) {
+  main {
+    margin: 1rem;
+    padding: 1rem;
+  }
+
+  .input-row {
+    flex-direction: column;
+  }
+}

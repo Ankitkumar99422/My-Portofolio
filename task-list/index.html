@@ -1,1 +1,27 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Student practice</title><link rel="stylesheet" href="style.css"><script src="app.js" defer></script></head><body><main><h1>My task list</h1><form id="form"><label>Task <input id="text" maxlength="200"></label><button>Add</button></form><ul id="list"></ul><p id="message" role="status"></p></main></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My Task List</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main>
+    <h1>My task list</h1>
+
+    <form id="form">
+      <label for="text">Task</label>
+      <div class="input-row">
+        <input id="text" type="text" maxlength="200" placeholder="Enter a task..." autocomplete="off">
+        <button type="submit">Add</button>
+      </div>
+    </form>
+
+    <p id="message" role="status" aria-live="polite"></p>
+
+    <ul id="list" aria-label="Saved tasks"></ul>
+  </main>
+</body>
+</html>
